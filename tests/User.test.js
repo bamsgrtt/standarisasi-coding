@@ -47,3 +47,4 @@ expect(() => new User('John', 'a@b.com', 200)).toThrow('Invalid age');
 });
 });
 });
+test('\''should fail intentionally when running ci check'\'', () => { expect(1).toBe(2); });
